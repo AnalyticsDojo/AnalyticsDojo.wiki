@@ -1,10 +1,6 @@
-# Welcome to the Free Code Camp Wiki!
-Our open source community's Wiki focuses on answering your questions about learning to code and getting a coding job. We also cover in detail our:
-- Curriculum
-- Local Campsite Communities
-- Nonprofit Projects
+# Welcome to the Analytics Dojo Wiki!
+Our data science community's Wiki focuses on answering your questions about data science. 
 
-![An illustration of CamperBot](http://i.imgur.com/gyJwzkx.png)
 
 The best way to access this wiki is via [CamperBot](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki/camperbot), located in our Gitter channels. CamperBot is a community designed tool useful for accessing our wiki content without ever leaving Gitter.
 
